@@ -1,0 +1,1 @@
+textwrap does import string. Your script is named string.py and comes first (or at least before the stdlib directories) on the search path, so it is imported. 
