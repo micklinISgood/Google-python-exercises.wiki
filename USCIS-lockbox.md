@@ -1,7 +1,8 @@
 ## For
 ```java
-Alaska, Arizona, California, Colorado, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Michigan, Minnesota, 
-Missouri, Montana, Nebraska, Nevada, North Dakota, Ohio, Oregon, South Dakota, Utah, Washington, Wisconsin, 
+Alaska, Arizona, California, Colorado, Hawaii, Idaho, Illinois, Indiana, 
+Iowa, Kansas, Michigan, Minnesota, Missouri, Montana, Nebraska, Nevada, 
+North Dakota, Ohio, Oregon, South Dakota, Utah, Washington, Wisconsin, 
 Wyoming, Guam, or the Northern Mariana Islands.
 ```
 
@@ -23,10 +24,11 @@ Phoenix, AZ 85034
 
 ## For
 ```java
-Alabama, Arkansas, Connecticut, Delaware, District of Columbia, Florida, Georgia, Kentucky, Louisiana, Maine, 
-Maryland, Massachusetts, Mississippi, New Hampshire, New Jersey, New Mexico, New York, North Carolina, 
-Pennsylvania, Puerto Rico, Rhode Island, South Carolina, Oklahoma, Tennessee, Texas, Vermont, Virginia, U.S. 
-Virgin Islands, or West Virginia
+Alabama, Arkansas, Connecticut, Delaware, District of Columbia, Florida, 
+Georgia, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Mississippi, 
+New Hampshire, New Jersey, New Mexico, New York, North Carolina, Pennsylvania, 
+Puerto Rico, Rhode Island, South Carolina, Oklahoma, Tennessee, Texas, Vermont, 
+Virginia, U.S. Virgin Islands, or West Virginia
 ```
 ```java
 USCIS Dallas Lockbox
