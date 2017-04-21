@@ -16,7 +16,9 @@ ID-photo, 0.31
 * walgreens 4*6 printing
 * Passport Photo Booth - Take & Print ID Pictures By TRB Ventures LLC 
 * adobe illustrator remove background
+
 Mailing, 23.75
+
 USCIS EAD application fee, 410
 
 
