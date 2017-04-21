@@ -1,17 +1,21 @@
 ### TimeLine
 
-3/2 Mailed out by using USPS Priority Mail Express 1 day. 
+3/2 Mailed out by using USPS Priority Mail Express 1 day.
+ 
 3/10 USCIS do_not_reply email for tracking number.
-4/6 USCIS produced card. 
-4/17 USCIS mailed card. 
+
+4/6 USCIS produced card.
+ 
+4/17 USCIS mailed card.
+ 
 4/20 Received card. 
 
 ### Costs
 
 ID-photo, 0.31
-walgreens 4*6 printing
- Passport Photo Booth - Take & Print ID Pictures By TRB Ventures LLC 
-adobe illustrator remove background
+* walgreens 4*6 printing
+* Passport Photo Booth - Take & Print ID Pictures By TRB Ventures LLC 
+* adobe illustrator remove background
 Mailing, 23.75
 USCIS EAD application fee, 410
 
